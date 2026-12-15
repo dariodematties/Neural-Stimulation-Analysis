@@ -7,7 +7,7 @@ neural stimulation.
 
 ### Katahara et al. (2026)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/Neural-Stimulation-Analysis/blob/main/Katahara2026.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dariodematties/Neural-Stimulation-Analysis/blob/main/Katahara2026.ipynb)
 
 ## Dataset
 
