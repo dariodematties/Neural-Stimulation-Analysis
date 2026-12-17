@@ -1,0 +1,49 @@
+encoder,task,split,held_out,space,method,balanced_accuracy
+summary,phase,Validation,S03,Full,Linear,0.4246638478272661
+summary,phase,Validation,S05,Full,Linear,0.3333333333333333
+summary,phase,Test,S02,Full,Linear,0.4501270986498622
+summary,phase,Test,S14,Full,Linear,0.505636322741586
+summary,phase,Test,S09,Full,Linear,0.37125155292807266
+summary,phase,Validation,S03,Full,Cluster vote,0.3333333333333333
+summary,phase,Validation,S05,Full,Cluster vote,0.3333333333333333
+summary,phase,Test,S02,Full,Cluster vote,0.4113277623026927
+summary,phase,Test,S14,Full,Cluster vote,0.3333333333333333
+summary,phase,Test,S09,Full,Cluster vote,0.3333333333333333
+summary,phase,Validation,S03,2D,Linear,0.3767560664112388
+summary,phase,Validation,S05,2D,Linear,0.27793364007032506
+summary,phase,Test,S02,2D,Linear,0.3333333333333333
+summary,phase,Test,S14,2D,Linear,0.37051282051282053
+summary,phase,Test,S09,2D,Linear,0.3333333333333333
+summary,phase,Validation,S03,2D,Cluster vote,0.3333333333333333
+summary,phase,Validation,S05,2D,Cluster vote,0.3333333333333333
+summary,phase,Test,S02,2D,Cluster vote,0.3333333333333333
+summary,phase,Test,S14,2D,Cluster vote,0.3333333333333333
+summary,phase,Test,S09,2D,Cluster vote,0.3333333333333333
+summary,phase,Validation,S03,3D,Linear,0.34510522516519515
+summary,phase,Validation,S05,3D,Linear,0.3333333333333333
+summary,phase,Test,S02,3D,Linear,0.3333333333333333
+summary,phase,Test,S14,3D,Linear,0.6287490287490288
+summary,phase,Test,S09,3D,Linear,0.30000963886389925
+summary,phase,Validation,S03,3D,Cluster vote,0.3333333333333333
+summary,phase,Validation,S05,3D,Cluster vote,0.3333333333333333
+summary,phase,Test,S02,3D,Cluster vote,0.4168987929433612
+summary,phase,Test,S14,3D,Cluster vote,0.3333333333333333
+summary,phase,Test,S09,3D,Cluster vote,0.3333333333333333
+summary,participant,Cross-phase,Pre,Full,Linear,0.8590906416160411
+summary,participant,Cross-phase,Pre,Full,Cluster vote,0.7009282359642985
+summary,participant,Cross-phase,Pre,2D,Linear,0.5604877304319058
+summary,participant,Cross-phase,Pre,2D,Cluster vote,0.5668912535783422
+summary,participant,Cross-phase,Pre,3D,Linear,0.6933841439055191
+summary,participant,Cross-phase,Pre,3D,Cluster vote,0.7019906621187781
+summary,participant,Cross-phase,Stim,Full,Linear,0.9557133556775883
+summary,participant,Cross-phase,Stim,Full,Cluster vote,0.704349547275986
+summary,participant,Cross-phase,Stim,2D,Linear,0.6628387973878503
+summary,participant,Cross-phase,Stim,2D,Cluster vote,0.6432347125044262
+summary,participant,Cross-phase,Stim,3D,Linear,0.8882555889262373
+summary,participant,Cross-phase,Stim,3D,Cluster vote,0.7206256206332603
+summary,participant,Cross-phase,Post,Full,Linear,0.9081026874517752
+summary,participant,Cross-phase,Post,Full,Cluster vote,0.5815528262392016
+summary,participant,Cross-phase,Post,2D,Linear,0.5008484471113785
+summary,participant,Cross-phase,Post,2D,Cluster vote,0.5146475611678307
+summary,participant,Cross-phase,Post,3D,Linear,0.7387598527929353
+summary,participant,Cross-phase,Post,3D,Cluster vote,0.5355180256947731
