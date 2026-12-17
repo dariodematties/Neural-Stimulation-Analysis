@@ -9,6 +9,18 @@ neural stimulation.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dariodematties/Neural-Stimulation-Analysis/blob/main/Katahara2026.ipynb)
 
+### [Temporal JEPA](Temporal_JEPA.ipynb)
+
+Train and compare baseline and regularized models, then explore the learned representations.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dariodematties/Neural-Stimulation-Analysis/blob/main/Temporal_JEPA.ipynb)
+
+### [Physiological statistics](Physiological_statistics.ipynb)
+
+Compare PCA projections, clustering and classification using the mean and standard deviation of each signal over 64 beats.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dariodematties/Neural-Stimulation-Analysis/blob/main/Physiological_statistics.ipynb)
+
 ## Dataset
 
 The dataset contains beat-by-beat cardiovascular measurements
@@ -29,7 +41,20 @@ vagus nerve stimulation (taVNS).
 
 ## Running online
 
-Click the Open in Colab button and select Runtime > Run all.
+Choose the **Open in Colab** button for your notebook.
+
+For **Katahara et al. (2026)** and **Temporal JEPA**, select **Runtime > Run all**.
+
+For **Physiological statistics**, add a code cell at the top of the notebook
+and run it once in a fresh Colab runtime before running the analysis.
+
+```python
+!git clone --depth 1 https://github.com/dariodematties/Neural-Stimulation-Analysis.git /content/Neural-Stimulation-Analysis
+%cd /content/Neural-Stimulation-Analysis
+```
+
+The repository includes `physiology/data/windows.csv`, so you can run this
+analysis without training JEPA first.
 
 ## Running locally
 
