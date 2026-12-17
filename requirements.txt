@@ -1,4 +1,9 @@
 numpy
+pandas
 matplotlib
 jupyterlab
 ipykernel
+torch
+scikit-learn
+ipywidgets
+tqdm
